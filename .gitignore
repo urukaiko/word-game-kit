@@ -1,0 +1,29 @@
+# SvelteKit generated
+.svelte-kit/
+
+# Dependencies
+node_modules/
+
+# Build output
+build/
+
+# Bun
+bun.lockb
+bun.lock
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Env
+.env
+.env.*
+
+# Qwen
+.qwen/

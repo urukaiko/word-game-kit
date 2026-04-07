@@ -1,0 +1,15 @@
+name: word-game-kit
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - HOST=0.0.0.0
+      - PORT=3000
+      - DATA_DIR=/data
+    volumes:
+      - ./data:/data:ro
